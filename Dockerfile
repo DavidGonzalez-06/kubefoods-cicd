@@ -1,10 +1,10 @@
-FROM nginx:1.25-alpine
+﻿FROM nginx:1.25-alpine
 COPY app/index.html /usr/share/nginx/html/
 RUN echo 'server { \
     listen 80; \
     location /health { \
         access_log off; \
-        return 500 "healthy\n"; \
+        return 200 "healthy\n"; \
         add_header Content-Type text/plain; \
     } \
     location / { \
