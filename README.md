@@ -48,4 +48,5 @@ Para demostrar la capacidad de "Self-Healing", se introdujo un error intencional
 Este proyecto demuestra que la automatización no termina en el despliegue ("Fire and Forget"). Es crítico implementar mecanismos de validación post-despliegue. La capacidad de realizar un Rollback automatizado asegura la alta disponibilidad del servicio y protege la experiencia del usuario final ante errores humanos o de código.
 
 ---
-**Autor:** David González
+**Autores:** David González y Alfonso Lirola
+
